@@ -2,52 +2,48 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Simple Website</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <meta namre="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="number-guess.css">
+    <link rel="stylesheet" href="style.css"></link>
 </head>
 <body>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#interactive">Try It</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <header id="home">
-        <h1>Welcome to My Website ✨</h1>
-        <p>Type your name and click the button to see a personalized greeting!
-            This website is created for 
-        </p>
-    </header>
-
+    
     <div class="container">
-        <section id="about">
-            <h2>About This Site</h2>
-            <p>This is a website where you type  your name and automatically greet you<br>
-            I created this website to make interactions feel more personal and welcoming.</p><br>
-        </section>
+        <h1>🎯 Guess The Number</h1>
 
-        <section id="interactive">
-            <h2>👋 Say Hello</h2>
-            <p>Type your name and click the button:</p>
-            <input type="text" id="nameInput" placeholder="Enter your name">
-            <button onclick="showGreeting()">Greet Me!</button>
-            <div id="greetingResult"></div>
-        </section>
+        <p class="subtitle">
+            I'm thinking of a number between
+            <b>1 and 100</b>
+        </p>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>📧 Email: jenicasigue16@gmail.com</p>
-        </section>
+        <div class="game-card">
+            <input type="number" id="guessInput" placeholder="Enter your guess">
+
+            <button id="guessBtn">
+                Guess
+            </button>
+
+            <h2 id="message">Start Guessing...</h2>
+
+            <div class="info">
+                <div class="box">
+                    <h3 id="attempts">0</h3>
+                    <p>Attempts</p>
+                </div>
+
+                <div class="box">
+                    <h3 id="bestScore">--</h3>
+                    <p>Best Score</p>
+                </div>
+            </div>
+
+            <button id="restartBtn">🔁 New Game</button>
+        </div>
+
     </div>
 
-    <footer>
-        <p>&copy; Thank you for visiting my website</p> 
-    </footer>
-
+    <script src="number-guess.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
