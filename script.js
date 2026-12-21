@@ -10,3 +10,6 @@ function showGreeting() {
         resultArea.style.color = "#38a169";
     }
 }
+
+// ✅ This line removes the "declared but never read" warning
+window.showGreeting = showGreeting;
